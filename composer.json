@@ -2,7 +2,7 @@
     "type": "symfony-bundle",
     "license": "MIT",
     "name": "stringkey/bit-magic-bundle",
-    "description": "Symfony bundle that allows you to do bit manipulations in code and with symfony forms",
+    "description": "Symfony bundle that allows you to do bit manipulations in code and with Symfony forms",
     "authors": [
         {
             "name": "Erik van de Laar",
@@ -12,10 +12,10 @@
     "require": {
         "php": "~8.4.27 || >=8.5.12",
         "ext-ctype": "*",
-        "symfony/config": "^7.4 || ^8.0",
-        "symfony/form": "^7.4 || ^8.0",
-        "symfony/dependency-injection": "^7.4 || ^8.0",
-        "symfony/http-kernel": "^7.4 || ^8.0"
+        "symfony/config": "^7.4 || ^8.1",
+        "symfony/form": "^7.4 || ^8.1",
+        "symfony/dependency-injection": "^7.4 || ^8.1",
+        "symfony/http-kernel": "^7.4 || ^8.1"
     },
     "autoload": {
         "psr-4": {
